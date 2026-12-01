@@ -1,0 +1,77 @@
+[
+{
+    "tipo": "enlace",
+    "texto": "Gmail",
+    "destino": "https://mail.google.com/mail/&ogbl"
+},
+{
+    "tipo": "enlace",
+    "texto": "Imágenes",
+    "destino": "https://www.google.com/imghp?hl=es-419&ogbl"
+},
+{
+    "tipo": "enlace",
+    "texto": "Acceder",
+    "destino": "https://accounts.google.com/ServiceLogin?hl=es-419&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e"
+},
+{
+    "tipo": "enlace",
+    "texto": "English",
+    "destino": "https://www.google.com/setprefs?sig=0_qaJAjXrFX-aYtIuG1Efhl6fVPm0%3D&hl=en&source=homepage&sa=X&ved=2ahUKEwiW3tLY5bKYAxUZH0QIHYe4PCAQ2ZgBegQIABAm"
+},
+{
+    "tipo": "enlace",
+    "texto": "Sobre Google",
+    "destino": "https://about.google/?utm_source=google-MX&utm_medium=referral&utm_campaign=hp-footer&fg=1"
+},
+{
+    "tipo": "enlace",
+    "texto": "Publicidad",
+    "destino": "https://www.google.com/intl/es-419_mx/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1"
+},
+{
+    "tipo": "enlace",
+    "texto": "Negocios",
+    "destino": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1"
+},
+{
+    "tipo": "enlace",
+    "texto": "Cómo funciona la Búsqueda",
+    "destino": "https://google.com/search/howsearchworks/?fg=1"
+},
+{
+    "tipo": "enlace",
+    "texto": "Privacidad",
+    "destino": "https://policies.google.com/privacy?hl=es-419&fg=1"
+},
+{
+    "tipo": "enlace",
+    "texto": "Condiciones",
+    "destino": "https://policies.google.com/terms?hl=es-419&fg=1"
+},
+{
+    "tipo": "enlace",
+    "texto": "Configuración de búsqueda",
+    "destino": "https://www.google.com/preferences?hl=es-419&fg=1"
+},
+{
+    "tipo": "enlace",
+    "texto": "Búsqueda avanzada",
+    "destino": "https://www.google.com/advanced_search?hl=es-419&fg=1"
+},
+{
+    "tipo": "enlace",
+    "texto": "Tus datos en la Búsqueda",
+    "destino": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com"
+},
+{
+    "tipo": "enlace",
+    "texto": "Historial de búsqueda",
+    "destino": "https://www.google.com/history/optout?hl=es-419&fg=1"
+},
+{
+    "tipo": "enlace",
+    "texto": "Buscar en Ayuda",
+    "destino": "https://support.google.com/websearch/?p=ws_results_help&hl=es-419&fg=1"
+}
+]

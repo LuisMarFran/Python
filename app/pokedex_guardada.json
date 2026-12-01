@@ -1,0 +1,19 @@
+[
+    {
+        "id": 4,
+        "nombre": "charmander",
+        "tipos": [
+            "fire"
+        ],
+        "altura_m": 0.6,
+        "peso_kg": 8.5,
+        "estadisticas": {
+            "hp": 39,
+            "attack": 52,
+            "defense": 43,
+            "special-attack": 60,
+            "special-defense": 50,
+            "speed": 65
+        }
+    }
+]
